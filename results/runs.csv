@@ -1,0 +1,6 @@
+at,note,solver,workflow_sha,cases,requests,server_calls,cache_hits,retries,failures,fallback_cases
+2026-12-10T09:41:47Z,dev,workflow.solve_case,3745e7231503,100,371,371,0,0,0,0
+2026-12-10T09:51:58Z,fault=0,workflow.solve_case,3745e7231503,100,371,371,0,0,0,0
+2026-12-10T09:52:35Z,fault=0.05,workflow.solve_case,3745e7231503,100,371,385,0,14,0,0
+2026-12-10T09:54:08Z,fault=0.2,workflow.solve_case,3745e7231503,100,365,461,0,96,3,3
+2026-12-10T09:56:07Z,final,workflow.solve_case,3745e7231503,100,371,371,0,0,0,0
